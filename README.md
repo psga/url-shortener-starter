@@ -335,3 +335,11 @@ incluye revisiones adicionales a las de la tabla. Sacar 100 en el autocalificado
 garantiza la nota final.
 
 Al terminar la evaluación, el proyecto se borra (sección 5).
+
+## Uso de IA
+
+Se utilizó Claude (Anthropic) como asistente para:
+- Análisis de la arquitectura en Google Cloud y resolución de la dependencia vulnerable (`starlette` y `fastapi`) mediante `pip-audit`.
+- Creación de los `Dockerfile` para frontend y backend con Python 3.11.
+- Diseño de la infraestructura como código con Terraform (Cloud Run, Cloud SQL PostgreSQL, Secret Manager, IAM y Artifact Registry).
+- Creación del workflow de CI/CD con GitHub Actions.
